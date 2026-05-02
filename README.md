@@ -94,7 +94,6 @@ The interpreter uses separate memory areas for:
 - command table
 - pointers
 
-More details are available in [`docs/memory_layout.md`](docs/memory_layout.md).
 
 ## Example Program
 
@@ -104,16 +103,4 @@ More details are available in [`docs/memory_layout.md`](docs/memory_layout.md).
 
 This example uses a loop to modify another memory cell and then outputs its value.
 
-## Documentation
 
-- [`docs/architecture.md`](docs/architecture.md) — internal structure of the interpreter
-- [`docs/command_set.md`](docs/command_set.md) — supported commands
-- [`docs/memory_layout.md`](docs/memory_layout.md) — memory layout and addresses
-
-## Author
-
-Anton / MarAndrey77
-
-## License
-
-This project is licensed under the MIT License.
